@@ -34,9 +34,6 @@ export async function listaDeCategorias() {
         categoriasPresentes.forEach(categoria => {
             adicionarCategorias.appendChild(criarBotaoCategoria(categoria));
         });
-
-        listaDeProdutos("Todos");
-
     } catch (erro) {
         console.error("Erro ao carregar as categorias:", erro);
         adicionarCategorias.innerHTML = `<h1>Erro ao carregar as categorias</h1>`;
